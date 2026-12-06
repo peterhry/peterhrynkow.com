@@ -114,4 +114,4 @@ This is harder than initial generation because it requires understanding the exi
 
 ---
 
-*This is Part 2 of a three-part series. [Part 1]({% post_url 2025-02-01-schema-driven-platforms %}) covered schema-driven platform architecture. [Part 3]({% post_url 2025-02-15-i-built-an-event-router-then-deleted-it %}) covers what I learned from building a custom event-driven architecture, then deleting it.*
+*This is Part 2 of a two-part series. [Part 1]({% post_url 2025-02-01-schema-driven-platforms %}) covered schema-driven platform architecture.*
