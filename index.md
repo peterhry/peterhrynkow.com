@@ -7,7 +7,6 @@ title: "Home"
 <p class="profile-links">
   <a href="{{ site.author.github }}">GitHub</a>
   <a href="{{ site.author.linkedin }}">LinkedIn</a>
-  <a href="{{ site.author.codepen }}">CodePen</a>
 </p>
 
 ## Writing
