@@ -258,8 +258,18 @@ pre code {
   margin-top: 0;
 }
 
-.post-year li + li {
-  margin-top: 1.25rem;
+.post-year li {
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--color-rule);
+}
+
+.post-year li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.post-year li:last-child {
+  padding-bottom: 0;
 }
 
 .post-year a,
