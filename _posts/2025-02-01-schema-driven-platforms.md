@@ -95,4 +95,4 @@ Most engineers will resist this shift because writing constraints feels less cre
 
 ---
 
-*This is Part 1 of a three-part series on building AI-enabled SaaS platforms. Next up: [using generative AI to produce validated product configuration at onboarding time]({% post_url 2025-02-08-ai-generates-configuration-not-code %}).*
+*This is Part 1 of a two-part series on building AI-enabled SaaS platforms. Next up: [using generative AI to produce validated product configuration at onboarding time]({% post_url 2025-02-08-ai-generates-configuration-not-code %}).*
