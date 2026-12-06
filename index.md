@@ -4,20 +4,18 @@ title: "Home"
 
 # {{ site.description }}
 
-<a href="{{ site.author.github }}">GitHub</a> •
-<a href="{{ site.author.linkedin }}">LinkedIn</a> •
-<a href="{{ site.author.codepen }}">CodePen</a>
+<p class="profile-links">
+  <a href="{{ site.author.github }}">GitHub</a>
+  <a href="{{ site.author.linkedin }}">LinkedIn</a>
+  <a href="{{ site.author.codepen }}">CodePen</a>
+</p>
 
 ## Writing
 
-<ul class="article-list" hx-boost="true">
-  {% for post in site.posts %}
-    <li><a href="{{ post.url }}">{{ post.title }}</a><br>{{ post.date | date_to_string }}</li>
-  {% endfor %}
-</ul>
+{% include post-list.html %}
 
 ## Projects
-<ul class="article-list">
+<ul class="plain-list">
   <li><a href="https://circletype.labwire.ca">CircleType.js</a></li>
 </ul>
 
